@@ -1,0 +1,44 @@
+03:34:58 disk use: free 82051MB; base/.git 1020MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/restored-queue.tsv=2 /home/runner/work/open-math-agents/open-math-agents/flaghold=71 /home/runner/work/open-math-agents/open-math-agents/base=5773 
+03:45:04 disk use: free 33359MB; base/.git 1038MB; slots .git 3713MB (packs base 1, old 0=0MB private 26=1124MB; loose 1137=664MB); work 4MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1980 /home/runner/work/open-math-agents/open-math-agents/backlog=5773 /home/runner/work/open-math-agents/open-math-agents/base=5791 
+03:55:03 disk use: free 24067MB; base/.git 1073MB; slots .git 5556MB (packs base 1, old 0=0MB private 48=1937MB; loose 2406=988MB); work 7MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1980 /home/runner/work/open-math-agents/open-math-agents/backlog=5773 /home/runner/work/open-math-agents/open-math-agents/base=5826 
+04:05:07 disk use: free 18502MB; base/.git 1041MB; slots .git 10164MB (packs base 1, old 1=988MB private 23=799MB; loose 2384=949MB); work 19MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1980 /home/runner/work/open-math-agents/open-math-agents/backlog=5773 /home/runner/work/open-math-agents/open-math-agents/base=5794 
+04:07:18 budget pace: 61 calls/min, 49 min to reset, slots allowed 48
+04:07:33 budget (App token, limit 15000): core 14766, graphql 9689, queue 5949, busy 43/48
+04:07:33 review disk: 19479 MB free, checkout budget 48
+04:07:33 budget pace: 92 calls/min, 49 min to reset, slots allowed 48
+04:07:45 writer head: use #290679 matched=no ms=3045
+04:07:45 writer head: use #290736 matched=no ms=3045
+04:07:49 budget (App token, limit 15000): core 14759, graphql 9687, queue 5949, busy 43/48
+04:07:49 review disk: 19468 MB free, checkout budget 48
+04:07:49 budget pace: 70 calls/min, 49 min to reset, slots allowed 48
+04:07:57 refresh: base.lock was busy, 7 tries skipped without waiting
+dedicated writer credits: 0/0 acknowledged
+04:07:59 github backoff: 12 of 14 worker reads failed in 3 min; cap 12, admissions paused 60s
+04:08:04 budget (App token, limit 15000): core 14753, graphql 9687, queue 5962, busy 23/48
+04:08:04 review disk: 19462 MB free, checkout budget 48
+04:08:04 budget pace: 54 calls/min, 49 min to reset, slots allowed 48
+04:08:19 budget (App token, limit 15000): core 14747, graphql 9687, queue 5962, busy 20/48
+04:08:19 review disk: 19425 MB free, checkout budget 48
+04:08:19 budget pace: 44 calls/min, 48 min to reset, slots allowed 48
+dedicated writer credits: 0/0 acknowledged
+04:08:33 budget (App token, limit 15000): core 14743, graphql 9687, queue 5970, busy 20/48
+04:08:33 review disk: 19425 MB free, checkout budget 48
+04:08:34 budget pace: 35 calls/min, 48 min to reset, slots allowed 48
+dedicated writer credits: 0/0 acknowledged
+04:08:45 writer head: use #290480 matched=yes ms=332
+04:08:48 budget (App token, limit 15000): core 14738, graphql 9687, queue 5970, busy 19/48
+04:08:48 review disk: 19373 MB free, checkout budget 48
+04:08:48 budget pace: 30 calls/min, 48 min to reset, slots allowed 48
+dedicated writer credits: 0/0 acknowledged
+04:09:03 budget (App token, limit 15000): core 14732, graphql 9687, queue 5971, busy 18/48
+04:09:03 review disk: 19301 MB free, checkout budget 48
+04:09:03 budget pace: 28 calls/min, 48 min to reset, slots allowed 48
+04:09:04 credit retry pass: 8490 waiting, 30 attempted: step_not_registered_yet=13 step_check_unavailable=6 no_answer=5 ok=4 final=1 github_unavailable=1
+04:09:18 budget (App token, limit 15000): core 14732, graphql 9687, queue 5971, busy 18/48
+04:09:18 review disk: 19303 MB free, checkout budget 48
+04:09:18 budget pace: 18 calls/min, 47 min to reset, slots allowed 48
+dedicated writer credits: 0/0 acknowledged
+04:09:33 budget (App token, limit 15000): core 14731, graphql 9687, queue 5981, busy 17/48
+04:09:33 review disk: 19192 MB free, checkout budget 48
+04:09:33 budget pace: 13 calls/min, 47 min to reset, slots allowed 48
+dedicated writer credits: 0/0 acknowledged
